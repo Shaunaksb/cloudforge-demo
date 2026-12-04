@@ -1,0 +1,14 @@
+{
+  "name": "cloudforge-demo-api",
+  "version": "1.0.0",
+  "description": "Minimal Express.js demo API with health dashboard and Swagger UI for CloudForge Kubernetes deployment demos",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
